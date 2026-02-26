@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ToolVerse - Tools</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="logo">ToolVerse</div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="tools.html">Tools</a>
+    <a href="about.html">About</a>
+  </nav>
+</header>
+
+<section class="hero">
+<h1>Tool Categories</h1>
+<p>Click a tool to start using it instantly.</p>
+</section>
+
+<!-- TEXT TOOLS -->
+<section class="tool-categories" id="text-tools">
+<h2>Text Tools</h2>
+
+<div class="card">
+<h3>Word Counter</h3>
+<textarea id="textInput" placeholder="Paste your text here"></textarea>
+<button onclick="countWords()">Count Words</button>
+<div id="wordCount"></div>
+</div>
+
+<div class="card">
+<h3>Text Reverser</h3>
+<textarea id="reverseInput" placeholder="Enter text"></textarea>
+<button onclick="reverseText()">Reverse Text</button>
+<div id="reversedText"></div>
+</div>
+
+<div class="card">
+<h3>Case Converter</h3>
+<textarea id="caseInput" placeholder="Enter text"></textarea>
+<select id="caseType">
+<option value="upper">UPPERCASE</option>
+<option value="lower">lowercase</option>
+<option value="title">Title Case</option>
+</select>
+<button onclick="convertCase()">Convert</button>
+<div id="caseOutput"></div>
+</div>
+
+<div class="card">
+<h3>Remove Extra Spaces</h3>
+<textarea id="spaceInput" placeholder="Enter text with extra spaces"></textarea>
+<button onclick="removeSpaces()">Clean</button>
+<div id="spaceOutput"></div>
+</div>
+</section>
+
+<!-- IMAGE TOOLS -->
+<section class="tool-categories" id="image-tools">
+<h2>Image Tools</h2>
+
+<div class="card">
+<h3>Image Compressor</h3>
+<p>Select an image to compress (placeholder)</p>
+<input type="file" accept="image/*" id="imageInput">
+</div>
+
+<div class="card">
+<h3>Image to Base64</h3>
+<input type="file" accept="image/*" id="base64ImageInput">
+<button onclick="imageToBase64()">Convert</button>
+<textarea id="base64Output" placeholder="Base64 output here"></textarea>
+</div>
+</section>
+
+<!-- CODE TOOLS -->
+<section class="tool-categories" id="code-tools">
+<h2>Code Tools</h2>
+
+<div class="card">
+<h3>JSON Formatter</h3>
+<textarea id="jsonInput" placeholder='Enter JSON here'></textarea>
+<button onclick="formatJSON()">Format JSON</button>
+<pre id="jsonOutput"></pre>
+</div>
+
+<div class="card">
+<h3>Minify CSS/JS</h3>
+<textarea id="minifyInput" placeholder="Paste code here"></textarea>
+<button onclick="minifyCode()">Minify</button>
+<pre id="minifyOutput"></pre>
+</div>
+
+<div class="card">
+<h3>HTML Escape/Unescape</h3>
+<textarea id="htmlInput" placeholder="Enter HTML"></textarea>
+<button onclick="escapeHTML()">Escape</button>
+<button onclick="unescapeHTML()">Unescape</button>
+<pre id="htmlOutput"></pre>
+</div>
+</section>
+
+<!-- UTILITY TOOLS -->
+<section class="tool-categories" id="utility-tools">
+<h2>Utility Tools</h2>
+
+<div class="card">
+<h3>Password Generator</h3>
+<input type="number" id="passLength" placeholder="Length (default 12)">
+<button onclick="generatePassword()">Generate</button>
+<div id="passwordOutput"></div>
+</div>
+
+<div class="card">
+<h3>QR Code Generator</h3>
+<input type="text" id="qrText" placeholder="Enter text or URL">
+<button onclick="generateQR()">Generate QR</button>
+<div id="qrOutput"></div>
+</div>
+
+<div class="card">
+<h3>Color Picker</h3>
+<input type="color" id="colorInput">
+<div id="colorOutput">Selected Color: #000000</div>
+</div>
+</section>
+
+<!-- FUN TOOLS -->
+<section class="tool-categories" id="fun-tools">
+<h2>Fun Tools</h2>
+
+<div class="card">
+<h3>Lorem Ipsum Generator</h3>
+<button onclick="generateLorem()">Generate Lorem Ipsum</button>
+<textarea id="loremOutput" placeholder="Generated text here"></textarea>
+</div>
+
+<div class="card">
+<h3>Random Joke Generator</h3>
+<button onclick="generateJoke()">Get Joke</button>
+<div id="jokeOutput"></div>
+</div>
+
+<div class="card">
+<h3>Random Number Fact</h3>
+<input type="number" id="numberFactInput" placeholder="Enter a number">
+<button onclick="numberFact()">Get Fact</button>
+<div id="numberFactOutput"></div>
+</div>
+
+<div class="card">
+<h3>BMI Calculator</h3>
+<input type="number" id="bmiWeight" placeholder="Weight (kg)">
+<input type="number" id="bmiHeight" placeholder="Height (cm)">
+<button onclick="calculateBMI()">Calculate BMI</button>
+<div id="bmiOutput"></div>
+</div>
+</section>
+
+<footer>
+© 2026 ToolVerse
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
